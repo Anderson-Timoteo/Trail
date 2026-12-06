@@ -1,0 +1,186 @@
+{
+ "legenda": [
+  {
+   "tipo": "Descanso",
+   "descricao": "Recuperação total, sem atividade física estruturada."
+  },
+  {
+   "tipo": "Corrida - Regenerativa",
+   "descricao": "Corrida muito leve (RPE 3-4), recuperação ativa entre treinos fortes."
+  },
+  {
+   "tipo": "Corrida - Subidas Curtas",
+   "descricao": "10 a 30s em subida forte. Potência muscular e recrutamento neuromuscular."
+  },
+  {
+   "tipo": "Corrida - Subidas Médias",
+   "descricao": "45s a 2min em subida. Potência-resistência e capacidade anaeróbia."
+  },
+  {
+   "tipo": "Corrida - Subidas Longas",
+   "descricao": "3 a 8min em subida sustentada. Resistência muscular localizada."
+  },
+  {
+   "tipo": "Corrida - Descidas Técnicas",
+   "descricao": "Técnica de descida: postura, passadas curtas, cadência, controle."
+  },
+  {
+   "tipo": "Corrida - Terreno Técnico",
+   "descricao": "Pedras, raízes, trilhas estreitas. Propriocepção e agilidade."
+  },
+  {
+   "tipo": "Corrida - Transição",
+   "descricao": "Blocos combinando subida/descida/plano, simulando a prova."
+  },
+  {
+   "tipo": "Corrida - Ritmo/Tempo Run",
+   "descricao": "Ritmo moderado a forte contínuo. Resistência aeróbia e economia."
+  },
+  {
+   "tipo": "Corrida - Longão Trilha",
+   "descricao": "Corrida mais longa da semana (domingo), progressão de km e D+."
+  },
+  {
+   "tipo": "Corrida - Simulação de Prova",
+   "descricao": "Reproduz condições da prova: terreno, ritmo, nutrição, hidratação."
+  },
+  {
+   "tipo": "Corrida - Shakeout Pré-prova",
+   "descricao": "Corrida curta e leve na véspera, soltura sem gerar fadiga."
+  },
+  {
+   "tipo": "Academia - Fortalecimento Inferiores",
+   "descricao": "Glúteos, quadríceps, posteriores, panturrilhas."
+  },
+  {
+   "tipo": "Academia - Estabilidade de Tornozelo/Propriocepção",
+   "descricao": "Equilíbrio, propriocepção, prevenção de entorses."
+  },
+  {
+   "tipo": "PROVA",
+   "descricao": "Dia da competição-alvo: 21 km, ~1.000 m de D+."
+  }
+ ],
+ "rpe": [
+  {
+   "rpe": 1,
+   "nome": "Esforço mínimo",
+   "ref": "Sentado, repouso total."
+  },
+  {
+   "rpe": 2,
+   "nome": "Muito leve",
+   "ref": "Caminhada leve."
+  },
+  {
+   "rpe": 3,
+   "nome": "Leve",
+   "ref": "Corrida regenerativa; consegue cantar."
+  },
+  {
+   "rpe": 4,
+   "nome": "Leve-moderado",
+   "ref": "Ritmo confortável; frases completas."
+  },
+  {
+   "rpe": 5,
+   "nome": "Moderado",
+   "ref": "Ritmo de longão fácil."
+  },
+  {
+   "rpe": 6,
+   "nome": "Moderado-forte",
+   "ref": "Ritmo de tempo run; frases curtas."
+  },
+  {
+   "rpe": 7,
+   "nome": "Forte",
+   "ref": "Ritmo de limiar; sustentável 20-40 min."
+  },
+  {
+   "rpe": 8,
+   "nome": "Muito forte",
+   "ref": "Séries de subida/intervalado."
+  },
+  {
+   "rpe": 9,
+   "nome": "Quase máximo",
+   "ref": "Trechos finais de simulação de prova."
+  },
+  {
+   "rpe": 10,
+   "nome": "Máximo",
+   "ref": "Esforço de prova/sprint final."
+  }
+ ],
+ "dicas": {
+  "Prevenção - Tornozelo": [
+   {
+    "t": "Fortalecimento contínuo",
+    "d": "Manter os treinos de estabilidade/propriocepção até a semana da prova."
+   },
+   {
+    "t": "Propriocepção",
+    "d": "Progredir: piso estável → olhos fechados → superfície instável → com perturbação."
+   },
+   {
+    "t": "Calçado",
+    "d": "Tênis de trail com boa aderência; nunca estrear calçado novo em treino-chave/prova."
+   },
+   {
+    "t": "Atenção em descidas",
+    "d": "Priorizar controle e passadas curtas antes de buscar velocidade."
+   },
+   {
+    "t": "Fadiga e técnica",
+    "d": "Atenção redobrada à técnica nos km finais de longões e simulações."
+   },
+   {
+    "t": "Sinais de alerta",
+    "d": "Dor aguda, inchaço ou instabilidade: interromper e avaliar com profissional."
+   },
+   {
+    "t": "Recuperação",
+    "d": "Respeitar a segunda de descanso e as semanas de recuperação programadas."
+   }
+  ],
+  "Estratégia de Prova": [
+   {
+    "t": "Ritmo geral",
+    "d": "Não usar o pace de asfalto como referência; nas subidas o alvo é o esforço (RPE 7-8)."
+   },
+   {
+    "t": "Estimativa de tempo",
+    "d": "Faixa realista: 2h45 a 3h15, ajustar após as simulações das semanas 13 e 15."
+   },
+   {
+    "t": "Subidas",
+    "d": "Caminhar nas mais íngremes preserva energia; cadência constante."
+   },
+   {
+    "t": "Descidas",
+    "d": "Tronco levemente à frente, passadas curtas e rápidas, olhar à frente."
+   },
+   {
+    "t": "Nutrição",
+    "d": "Carboidrato a cada 40-45 min, replicando o que foi testado nos longões."
+   },
+   {
+    "t": "Hidratação",
+    "d": "Regular desde o início, ajustando por temperatura e postos de apoio."
+   },
+   {
+    "t": "Largada",
+    "d": "Evitar sair rápido demais; primeiros km em esforço confortável (RPE 5-6)."
+   },
+   {
+    "t": "Atenção ao tornozelo",
+    "d": "Redobrar atenção após o km 10-12, quando a fadiga técnica aparece."
+   },
+   {
+    "t": "Parte final",
+    "d": "Usar a experiência das simulações para gerir a fadiga dos últimos km."
+   }
+  ]
+ }
+}

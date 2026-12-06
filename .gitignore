@@ -1,0 +1,29 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+pubspec.lock
+
+# Gerados no GitHub Actions (flutter create)
+/android/
+/ios/
+/web/
+/linux/
+/macos/
+/windows/
+/test/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Chaves de assinatura (nunca versionar)
+*.keystore
+*.jks
+keystore*.txt
