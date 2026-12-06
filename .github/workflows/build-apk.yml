@@ -49,6 +49,16 @@ jobs:
             fi
           done
 
+      # Bibliotecas recentes (câmera) exigem Kotlin 2.x.
+      - name: Atualizar Kotlin
+        run: |
+          for S in android/settings.gradle.kts android/settings.gradle; do
+            if [ -f "$S" ]; then
+              sed -i -E 's/(org\.jetbrains\.kotlin\.android"\)? version ")[^"]+"/\12.1.0"/' "$S"
+              grep -n "kotlin\|com.android.application" "$S"
+            fi
+          done
+
       # Assinatura fixa: sem ela, cada versão sai com uma chave diferente e o Android
       # obriga a desinstalar (perdendo os dados) para atualizar.
       - name: Chave de assinatura
