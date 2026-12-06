@@ -39,6 +39,16 @@ jobs:
           sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <uses-permission android:name="android.permission.CAMERA"/>\n    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>\n    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>\n    <application|' "$M"
           cat "$M"
 
+      # A câmera (leitura do QR) exige Android 6.0+ (API 23).
+      - name: Ajustar versão mínima do Android
+        run: |
+          for G in android/app/build.gradle.kts android/app/build.gradle; do
+            if [ -f "$G" ]; then
+              sed -i -E 's/minSdk(Version)? *=? *flutter\.minSdkVersion/minSdk = 23/' "$G"
+              grep -n "minSdk" "$G"
+            fi
+          done
+
       # Assinatura fixa: sem ela, cada versão sai com uma chave diferente e o Android
       # obriga a desinstalar (perdendo os dados) para atualizar.
       - name: Chave de assinatura
